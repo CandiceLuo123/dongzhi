@@ -1,0 +1,8 @@
+# Build-time only (needed to regenerate fonts and the music track).
+# numpy is pinned below 2.1 to match the SciPy wheels used by make_music.py.
+numpy>=1.26,<2.1
+scipy>=1.11
+soundfile>=0.12
+lameenc>=1.7
+fonttools[woff]>=4.50
+brotli>=1.1

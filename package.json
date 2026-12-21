@@ -1,0 +1,16 @@
+{
+  "name": "dongzhi-longest-night",
+  "version": "1.0.0",
+  "private": true,
+  "description": "冬至 · 今夜最长 — 一封有灯、有饭、有歌的冬至问候",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.4"
+  }
+}

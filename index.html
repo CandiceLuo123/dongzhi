@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>冬至 · 今夜最长</title>
+  <meta name="description" content="今晚夜很长。进来坐会儿，读一封信，吃一碗热的，给惦记的人留一盏灯。冬至安康。">
+  <meta name="theme-color" content="#0c1724">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="冬至 · 今夜最长">
+  <meta property="og:description" content="今晚夜很长。进来坐会儿，读一封信，吃一碗热的，给惦记的人留一盏灯。">
+  <meta property="og:image" content="https://candiceluo123.github.io/dongzhi/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./fonts/noto-serif-sc.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/lxgw-wenkai.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./src/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#letter">翻到信笺</a>
+
+  <!-- ============ HERO · 夜 ============ -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="stars stars--hero" id="starsHero" aria-hidden="true"></div>
+
+    <div class="hero__scene" aria-hidden="true">
+      <svg class="scene" viewBox="0 0 640 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="h-halo" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#ffc57a" stop-opacity=".52"/>
+            <stop offset=".42" stop-color="#f2a35c" stop-opacity=".24"/>
+            <stop offset="1" stop-color="#e58e4e" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="h-halo-inner" cx="50%" cy="54%" r="55%">
+            <stop offset="0" stop-color="#ffe9c0" stop-opacity=".55"/>
+            <stop offset=".55" stop-color="#f7bd77" stop-opacity=".22"/>
+            <stop offset="1" stop-color="#e7904c" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="h-glass" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffdfa4"/>
+            <stop offset=".42" stop-color="#f8bd74"/>
+            <stop offset="1" stop-color="#e28b48"/>
+          </linearGradient>
+          <radialGradient id="h-glass-warm" cx="50%" cy="62%" r="62%">
+            <stop offset="0" stop-color="#ffe4ad" stop-opacity=".85"/>
+            <stop offset=".55" stop-color="#f7b163" stop-opacity=".25"/>
+            <stop offset="1" stop-color="#c7652f" stop-opacity=".22"/>
+          </radialGradient>
+          <linearGradient id="h-wood" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#4a2c1c"/>
+            <stop offset=".5" stop-color="#2e1a10"/>
+            <stop offset="1" stop-color="#1b0f0a"/>
+          </linearGradient>
+          <linearGradient id="h-sill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#3c2417"/>
+            <stop offset="1" stop-color="#1a0e09"/>
+          </linearGradient>
+          <linearGradient id="h-snow" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f7fbff"/>
+            <stop offset=".6" stop-color="#d6e4ef"/>
+            <stop offset="1" stop-color="#9cb7cd"/>
+          </linearGradient>
+          <linearGradient id="h-snowbank" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#dfeaf3" stop-opacity=".85"/>
+            <stop offset=".45" stop-color="#a9c1d6" stop-opacity=".45"/>
+            <stop offset="1" stop-color="#7d9ab3" stop-opacity="0"/>
+          </linearGradient>
+          <radialGradient id="h-lantern" cx="38%" cy="34%" r="72%">
+            <stop offset="0" stop-color="#ffd796"/>
+            <stop offset=".48" stop-color="#f19a52"/>
+            <stop offset="1" stop-color="#bf4d2c"/>
+          </radialGradient>
+          <radialGradient id="h-spill" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#ffc878" stop-opacity=".42"/>
+            <stop offset="1" stop-color="#ffc878" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="h-lantern-glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#ffc474" stop-opacity=".44"/>
+            <stop offset=".22" stop-color="#ffb05a" stop-opacity=".22"/>
+            <stop offset=".5" stop-color="#f5974a" stop-opacity=".085"/>
+            <stop offset=".78" stop-color="#e7853c" stop-opacity=".022"/>
+            <stop offset="1" stop-color="#e7853c" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="h-rope" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#4c2f1e" stop-opacity="0"/>
+            <stop offset=".5" stop-color="#4c2f1e" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#2a1810" stop-opacity=".95"/>
+          </linearGradient>
+          <clipPath id="h-glass-clip">
+            <path d="M164 566 V286 A158 158 0 0 1 480 286 V566 Z"/>
+          </clipPath>
+          <g id="h-blossom">
+            <circle cx="0" cy="-4.4" r="3.2"/>
+            <circle cx="4.2" cy="-1.4" r="3.2"/>
+            <circle cx="2.6" cy="3.6" r="3.2"/>
+            <circle cx="-2.6" cy="3.6" r="3.2"/>
+            <circle cx="-4.2" cy="-1.4" r="3.2"/>
+          </g>
+          <circle id="h-blossom-core" r="1.7"/>
+        </defs>
+
+        <!-- warm halo -->
+        <ellipse class="scene__halo" cx="322" cy="360" rx="312" ry="300" fill="url(#h-halo)"/>
+        <ellipse cx="322" cy="640" rx="280" ry="34" fill="url(#h-spill)"/>
+
+        <!-- snow bank beneath the window -->
+        <path d="M72 628 C138 600 228 596 318 602 C418 608 512 604 580 630 C606 642 630 652 652 660 L652 690 L-12 690 C10 670 40 648 72 628 Z" fill="url(#h-snowbank)"/>
+
+        <!-- window frame -->
+        <path d="M138 596 V286 A184 184 0 0 1 506 286 V596 Z" fill="url(#h-wood)"/>
+        <path d="M138 596 V286 A184 184 0 0 1 506 286 V596" stroke="#7a4c2f" stroke-opacity=".45" stroke-width="2"/>
+        <path d="M150 590 V288 M494 590 V288" stroke="#150b07" stroke-opacity=".55" stroke-width="2"/>
+
+        <!-- glass + interior, clipped -->
+        <g clip-path="url(#h-glass-clip)">
+          <rect x="164" y="120" width="320" height="450" fill="url(#h-glass)"/>
+          <rect x="164" y="120" width="320" height="450" fill="url(#h-glass-warm)"/>
+          <!-- inner sill -->
+          <rect x="164" y="518" width="320" height="52" fill="#6b351b" opacity=".62"/>
+          <rect x="164" y="518" width="320" height="3" fill="#ffd79a" opacity=".55"/>
+
+          <!-- plum branch -->
+          <g stroke="#432415" fill="none" stroke-linecap="round" opacity=".9">
+            <path d="M488 350 C456 368 440 390 418 404 C404 414 396 434 378 444" stroke-width="4.6"/>
+            <path d="M444 387 C452 408 448 430 458 452" stroke-width="2.6"/>
+            <path d="M418 404 C404 396 392 390 380 374" stroke-width="2.4"/>
+            <path d="M398 432 C410 442 418 454 424 466" stroke-width="1.8"/>
+          </g>
+          <g fill="#ffe0ae" opacity=".95">
+            <use href="#h-blossom" transform="translate(382 373) scale(.95)"/>
+            <use href="#h-blossom" transform="translate(405 393) scale(.8)"/>
+            <use href="#h-blossom" transform="translate(446 418) scale(.9)"/>
+            <use href="#h-blossom" transform="translate(427 456) scale(.78)"/>
+            <use href="#h-blossom" transform="translate(388 428) scale(.82)"/>
+            <use href="#h-blossom" transform="translate(466 366) scale(.7)"/>
+          </g>
+          <g fill="#bd4c30">
+            <use href="#h-blossom-core" transform="translate(382 373)"/>
+            <use href="#h-blossom-core" transform="translate(405 393)"/>
+            <use href="#h-blossom-core" transform="translate(446 418)"/>
+            <use href="#h-blossom-core" transform="translate(427 456)"/>
+            <use href="#h-blossom-core" transform="translate(388 428)"/>
+            <use href="#h-blossom-core" transform="translate(466 366)"/>
+          </g>
+
+          <!-- steaming bowl on the sill -->
+          <g class="scene__bowl">
+            <ellipse cx="229" cy="518" rx="34" ry="7" fill="#572712" opacity=".38"/>
+            <path d="M200 506 C202 520 213 528 229 528 C245 528 256 520 258 506 Z" fill="#f4e5cd"/>
+            <path d="M204 512 C208 521 216 526 226 527" stroke="#c8a87e" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+            <ellipse cx="229" cy="506" rx="29" ry="5.6" fill="#fff4e2"/>
+            <ellipse cx="229" cy="506.4" rx="23" ry="3.8" fill="#d59658"/>
+            <circle cx="222" cy="504.8" r="4.4" fill="#fffaf0"/>
+            <circle cx="236" cy="505.6" r="4" fill="#fffaf0"/>
+          </g>
+          <g class="scene__steam" fill="none" stroke="#fff8ea" stroke-linecap="round">
+            <path class="steam steam--a" d="M221 497 C214 485 228 477 222 464 C217 454 224 448 224 440" stroke-width="2.2"/>
+            <path class="steam steam--b" d="M235 497 C241 486 229 478 235 466 C239 457 233 451 235 444" stroke-width="2"/>
+            <path class="steam steam--c" d="M228 493 C223 484 232 478 228 468" stroke-width="1.8"/>
+          </g>
+
+          <!-- cat sitting on the sill, looking at the snow -->
+          <g class="scene__cat">
+            <ellipse cx="360" cy="524" rx="48" ry="6" fill="#4a2412" opacity=".35"/>
+            <path d="M390 520 C410 524 430 516 430 500 C430 490 422 486 417 490 C422 498 418 508 406 512 C399 514 393 514 387 514 Z" fill="#3b2115"/>
+            <path d="M332 524 C324 502 328 474 342 460 C350 453 360 453 368 458 C384 468 394 494 394 524 Z" fill="#3b2115"/>
+            <path d="M337 436 L336 412 L352 427 Z" fill="#3b2115"/>
+            <path d="M360 427 L376 410 L377 436 Z" fill="#3b2115"/>
+            <circle cx="357" cy="445" r="20" fill="#3b2115"/>
+            <path d="M337 436 L336 412 L352 427 M332 506 C330 488 334 472 343 462" fill="none" stroke="#ffd79a" stroke-opacity=".28" stroke-width="1.5" stroke-linecap="round"/>
+          </g>
+
+          <!-- glass glow -->
+          <ellipse cx="322" cy="400" rx="210" ry="180" fill="url(#h-halo-inner)" class="scene__inner-glow"/>
+        </g>
+
+        <!-- lattice -->
+        <g class="scene__lattice" stroke="#372015" stroke-width="7" stroke-linecap="round" fill="none">
+          <path d="M164 286 H480"/>
+          <path d="M322 286 V566"/>
+          <path d="M243 286 V566"/>
+          <path d="M401 286 V566"/>
+          <path d="M164 392 H480"/>
+          <path d="M164 486 H480"/>
+          <path d="M322 286 L243 149"/>
+          <path d="M322 286 L401 149"/>
+          <path d="M322 286 L185 207"/>
+          <path d="M322 286 L459 207"/>
+          <path d="M276 286 A46 46 0 0 1 368 286"/>
+        </g>
+        <g class="scene__lattice-light" stroke="#ffcf86" stroke-opacity=".22" stroke-width="1.4" stroke-linecap="round" fill="none" transform="translate(1.4 1.4)">
+          <path d="M322 286 V566"/>
+          <path d="M243 286 V566"/>
+          <path d="M401 286 V566"/>
+          <path d="M164 392 H480"/>
+          <path d="M164 486 H480"/>
+        </g>
+
+        <!-- inner bevel -->
+        <path d="M164 566 V286 A158 158 0 0 1 480 286 V566 Z" stroke="#8a5735" stroke-opacity=".65" stroke-width="2"/>
+
+        <!-- snow on the frame -->
+        <path d="M184 168 C202 136 234 112 274 103 C288 100 300 105 294 111 C276 126 258 142 244 158 C224 170 202 174 184 168 Z" fill="url(#h-snow)"/>
+        <path d="M390 114 C408 111 426 118 438 131 C450 142 458 153 461 162 C442 155 421 142 403 128 C396 123 390 118 390 114 Z" fill="url(#h-snow)" opacity=".9"/>
+        <path d="M174 160 C192 140 218 120 252 110" stroke="#ffffff" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+
+        <!-- ledge -->
+        <rect x="100" y="586" width="444" height="22" rx="10" fill="url(#h-sill)"/>
+        <rect x="104" y="587" width="436" height="4" rx="2" fill="#7b4c2e" opacity=".6"/>
+        <path d="M98 593 C114 578 144 575 167 582 C186 571 216 575 230 592 L230 604 H98 Z" fill="url(#h-snow)"/>
+        <path d="M432 592 C449 578 477 578 491 587 C505 581 523 586 532 595 L532 605 H432 Z" fill="url(#h-snow)"/>
+        <path d="M108 590 C123 581 145 580 163 585" stroke="#ffffff" stroke-opacity=".7" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M446 588 C459 583 475 583 487 590" stroke="#ffffff" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+
+        <!-- hanging paper lantern -->
+        <g class="lantern">
+          <ellipse class="lantern__glow" cx="78" cy="182" rx="128" ry="140" fill="url(#h-lantern-glow)"/>
+          <path d="M78 14 C80 56 76 96 78 134" stroke="url(#h-rope)" stroke-width="2.6" stroke-linecap="round"/>
+          <rect x="64" y="131" width="28" height="9" rx="3" fill="#2a170f"/>
+          <ellipse cx="78" cy="181" rx="35" ry="43" fill="url(#h-lantern)"/>
+          <path d="M78 139 C62 154 60 204 76 223 M78 139 C94 154 96 204 80 223 M78 139 V223" stroke="#9a3c22" stroke-opacity=".38" stroke-width="1.5" fill="none"/>
+          <path d="M62 160 C58 176 60 196 68 208" stroke="#ffe5bb" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+          <rect x="65" y="220" width="26" height="8" rx="3" fill="#2a170f"/>
+          <path d="M70 228 C69 246 71 258 68 276 M78 228 C78 250 77 262 78 284 M86 228 C87 246 85 258 88 276" stroke="#c95f3d" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+
+    <canvas class="snow" id="snowHero" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="今夜最长 · 回到顶部">
+        <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2.6c.5 2.9 3.8 4.5 3.8 8.3a3.8 3.8 0 0 1-7.6 0c0-3.8 3.3-5.4 3.8-8.3Z" fill="currentColor"/>
+          <path d="M12 15.4V20M8.4 20.2h7.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span>今夜最长</span>
+      </a>
+      <p class="topbar__date"><span data-date-label>冬至 · 二〇二六</span></p>
+    </header>
+
+    <div class="hero__content">
+      <p class="hero__kicker"><span class="hero__kicker-line" aria-hidden="true"></span><span id="heroKicker">冬至 · 一年里夜最长的一天</span></p>
+      <h1 class="hero__title" id="heroTitle">今晚，<br><span class="hero__title-warm">夜很长。</span></h1>
+      <p class="hero__lead" id="heroLead">外面冷，进来坐会儿。<br>锅里有热的，灯也亮着。</p>
+      <div class="hero__actions">
+        <button class="btn btn--ember btn--enter" id="enterBtn" type="button">
+          <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.8c.5 2.7 3.5 4.2 3.5 7.7a3.5 3.5 0 0 1-7 0c0-3.5 3-5 3.5-7.7Z" fill="currentColor"/>
+            <path d="M12 14.4v5.2M8.6 19.8h6.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span id="enterBtnLabel">点亮灯，进屋坐坐</span>
+        </button>
+        <button class="text-link" id="readOnlyBtn" type="button">直接看信 <span aria-hidden="true">→</span></button>
+      </div>
+      <p class="hero__hint" id="heroHint"><span class="hero__note" aria-hidden="true">♪</span>点灯会放一首原创小曲《夜归》。不吵，刚好配今晚。</p>
+    </div>
+
+    <p class="hero__vertical" aria-hidden="true">夜长 · 灯暖 · 人安</p>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>慢慢往下</span>
+      <i></i>
+    </div>
+  </section>
+
+  <!-- ============ 01 · 信 ============ -->
+  <section class="letter paper" id="letter" aria-labelledby="letterHeading">
+    <div class="tear tear--top" aria-hidden="true">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+        <path d="M0 0 H1440 V34 C1370 58 1280 72 1180 62 C1060 50 980 22 860 28 C740 34 660 76 540 80 C420 84 330 48 220 46 C140 45 66 62 0 84 Z" fill="#0b1521"/>
+      </svg>
+    </div>
+    <div class="container letter__grid">
+      <aside class="letter__aside">
+        <p class="section-mark reveal"><span>01</span><i></i><span>一封信</span></p>
+        <h2 class="brush letter__heading" id="letterHeading" aria-label="见字如面">
+          <span class="reveal">见</span><span class="reveal">字</span><span class="reveal">如</span><span class="reveal">面</span>
+        </h2>
+        <div class="seal seal--aside reveal" aria-hidden="true"><span>冬</span><span>至</span></div>
+        <p class="letter__aside-note reveal">写于<span data-year-cn>二〇二六</span>年<br>冬至夜 · 灯下</p>
+        <svg class="plum" viewBox="0 0 160 250" aria-hidden="true">
+          <g fill="none" stroke="#4a362b" stroke-linecap="round">
+            <path d="M38 248 C52 208 58 170 86 128 C104 100 118 66 136 20" stroke-width="3.2"/>
+            <path d="M65 166 C86 154 106 150 130 150" stroke-width="2.2"/>
+            <path d="M92 118 C82 96 80 76 70 52" stroke-width="2"/>
+            <path d="M114 76 C124 86 136 92 148 94" stroke-width="1.8"/>
+            <path d="M79 138 C68 132 60 122 54 110" stroke-width="1.8"/>
+          </g>
+          <g class="plum__blossoms" fill="#c65b3f">
+            <g transform="translate(70 52)">
+              <circle cx="0" cy="-6" r="4.6"/><circle cx="5.7" cy="-1.9" r="4.6"/><circle cx="3.5" cy="4.9" r="4.6"/><circle cx="-3.5" cy="4.9" r="4.6"/><circle cx="-5.7" cy="-1.9" r="4.6"/><circle cx="0" cy="0" r="2.6" fill="#e9b56f"/>
+            </g>
+            <g transform="translate(54 108)">
+              <circle cx="0" cy="-5" r="3.9"/><circle cx="4.8" cy="-1.5" r="3.9"/><circle cx="2.9" cy="4.1" r="3.9"/><circle cx="-2.9" cy="4.1" r="3.9"/><circle cx="-4.8" cy="-1.5" r="3.9"/><circle cx="0" cy="0" r="2.2" fill="#e9b56f"/>
+            </g>
+            <g transform="translate(130 150)">
+              <circle cx="0" cy="-6" r="4.4"/><circle cx="5.7" cy="-1.9" r="4.4"/><circle cx="3.5" cy="4.9" r="4.4"/><circle cx="-3.5" cy="4.9" r="4.4"/><circle cx="-5.7" cy="-1.9" r="4.4"/><circle cx="0" cy="0" r="2.4" fill="#e9b56f"/>
+            </g>
+            <g transform="translate(148 94)">
+              <circle cx="0" cy="-5" r="3.6"/><circle cx="4.8" cy="-1.5" r="3.6"/><circle cx="2.9" cy="4.1" r="3.6"/><circle cx="-2.9" cy="4.1" r="3.6"/><circle cx="-4.8" cy="-1.5" r="3.6"/><circle cx="0" cy="0" r="2" fill="#e9b56f"/>
+            </g>
+            <circle cx="104" cy="60" r="3.4" fill="#d98a5f"/>
+            <circle cx="118" cy="98" r="3" fill="#d98a5f"/>
+            <circle cx="84" cy="150" r="3.2" fill="#d98a5f"/>
+          </g>
+        </svg>
+      </aside>
+
+      <article class="letter__body">
+        <p class="letter__to reveal" id="letterTo">读到这封信的你：</p>
+        <p class="reveal">今晚是冬至，一年里夜最长的一天。<br>天黑得早，风也凉，你那边降温了吗？</p>
+        <p class="reveal">小时候总觉得，冬至就是吃顿好的。<br>长大以后才慢慢明白，<br>冬至其实是<em class="mark">有人替你记着</em>：<br>天冷了，要添衣；再忙，也要吃饭。</p>
+        <p class="reveal">这一年，你大概也攒了不少不容易。<br>有些辛苦没跟谁说，<br>有些路，是自己一个人走过来的。</p>
+        <p class="letter__strong reveal">不管怎样，能走到今天，<br class="br-mobile">已经很好了。</p>
+        <p class="reveal">所以今晚，先把手头的事放一放吧。<br>去煮一碗饺子，或者汤圆，<br>让屋里有点热气，手机先扣在桌上。</p>
+        <p class="letter__strong reveal">夜再长，也会过去。</p>
+        <p class="reveal">从明天开始，白天会一天比一天长。<br>那些你正在等的事，<br>也会慢慢有回音。</p>
+        <p class="letter__wish brush reveal">冬至安康。</p>
+        <p class="letter__closing reveal">愿你今晚吃得暖、睡得好，<br>往后的日子，有人惦记，有灯可归。</p>
+        <div class="letter__sign reveal">
+          <span class="letter__sign-text">今夜，灯下</span>
+          <span class="seal seal--small" aria-hidden="true"><span>冬</span><span>至</span></span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 02 · 食 ============ -->
+  <section class="food paper" id="food" aria-labelledby="foodTitle">
+    <div class="container food__grid">
+      <div class="food__intro">
+        <p class="section-mark reveal"><span>02</span><i></i><span>今晚吃什么</span></p>
+        <h2 class="food__title reveal" id="foodTitle">南方的汤圆，<br>北方的饺子。</h2>
+        <p class="food__lead reveal">做法不一样，念想却差不多：<br>天冷了，要吃点热的。</p>
+
+        <div class="toggle reveal" role="group" aria-label="选择今晚吃哪一碗">
+          <span class="toggle__thumb" aria-hidden="true"></span>
+          <button class="toggle__btn is-active" type="button" data-food="tangyuan" aria-pressed="true">一碗汤圆</button>
+          <button class="toggle__btn" type="button" data-food="jiaozi" aria-pressed="false">一盘饺子</button>
+        </div>
+        <p class="food__note reveal" id="foodNote" aria-live="polite"><strong>黑芝麻馅的。</strong>刚出锅，咬小口，别烫着嘴。</p>
+        <p class="food__aside reveal">不管吃哪一碗，<strong>热的就好。</strong></p>
+      </div>
+
+      <div class="food__art reveal">
+        <svg class="bowl" id="bowl" viewBox="0 0 620 600" role="img" aria-labelledby="bowlTitle bowlDesc">
+          <title id="bowlTitle">一碗热腾腾的汤圆</title>
+          <desc id="bowlDesc">俯视的餐垫上放着一只瓷碗，盛着六颗白糯的汤圆，配着桂花和枸杞，旁边搁着一双木筷。</desc>
+          <defs>
+            <radialGradient id="f-mat" cx="42%" cy="36%" r="72%">
+              <stop offset="0" stop-color="#e3d2b3"/>
+              <stop offset=".7" stop-color="#d8c3a0"/>
+              <stop offset="1" stop-color="#cdb590"/>
+            </radialGradient>
+            <radialGradient id="f-shadow" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#5d4127" stop-opacity=".34"/>
+              <stop offset=".72" stop-color="#5d4127" stop-opacity=".14"/>
+              <stop offset="1" stop-color="#5d4127" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="f-glaze" cx="38%" cy="32%" r="74%">
+              <stop offset="0" stop-color="#fffcf5"/>
+              <stop offset=".62" stop-color="#f2e7d4"/>
+              <stop offset="1" stop-color="#d9c7ad"/>
+            </radialGradient>
+            <radialGradient id="f-soup" cx="46%" cy="42%" r="66%">
+              <stop offset="0" stop-color="#efc184"/>
+              <stop offset=".65" stop-color="#dc9e5d"/>
+              <stop offset="1" stop-color="#c17d42"/>
+            </radialGradient>
+            <radialGradient id="f-ball" cx="34%" cy="30%" r="72%">
+              <stop offset="0" stop-color="#ffffff"/>
+              <stop offset=".55" stop-color="#f8efe0"/>
+              <stop offset="1" stop-color="#decbae"/>
+            </radialGradient>
+            <radialGradient id="f-dough" cx="38%" cy="28%" r="78%">
+              <stop offset="0" stop-color="#fff9ec"/>
+              <stop offset=".58" stop-color="#f2e2c4"/>
+              <stop offset="1" stop-color="#d3b889"/>
+            </radialGradient>
+            <radialGradient id="f-vinegar" cx="42%" cy="38%" r="70%">
+              <stop offset="0" stop-color="#7e4225"/>
+              <stop offset=".7" stop-color="#522414"/>
+              <stop offset="1" stop-color="#34150d"/>
+            </radialGradient>
+            <linearGradient id="f-chopstick" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5f3a24"/>
+              <stop offset="1" stop-color="#2e1a10"/>
+            </linearGradient>
+            <pattern id="f-weave" width="10" height="10" patternUnits="userSpaceOnUse">
+              <path d="M0 5 H10 M5 0 V10" stroke="#8c6d45" stroke-opacity=".12" stroke-width=".8"/>
+            </pattern>
+            <g id="f-dumpling">
+              <ellipse cx="0" cy="13" rx="44" ry="13" fill="#6c4b29" opacity=".2"/>
+              <path d="M-44 2 C-40 -21 -20 -35 0 -35 C21 -35 41 -21 45 2 C36 19 -35 20 -44 2 Z" fill="url(#f-dough)" stroke="#c5a573" stroke-width="1.6"/>
+              <path d="M-42 1 C-26 -8 26 -8 43 1" fill="none" stroke="#caa97a" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+              <path d="M-31 -15 C-24 -24 -13 -28 -2 -29 M-10 -22 C-4 -29 5 -30 12 -28 M14 -27 C22 -24 28 -18 33 -9 M-33 -3 C-29 -8 -24 -11 -18 -13 M20 -13 C26 -11 31 -7 35 -2" fill="none" stroke="#b79162" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M-26 -18 C-20 -24 -12 -27 -4 -28" fill="none" stroke="#fffaf0" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>
+              <circle cx="-10" cy="-2" r="1.7" fill="#7f9a6f" opacity=".7"/>
+              <circle cx="8" cy="-5" r="1.4" fill="#7f9a6f" opacity=".6"/>
+              <circle cx="18" cy="2" r="1.3" fill="#7f9a6f" opacity=".55"/>
+            </g>
+          </defs>
+
+          <!-- placemat -->
+          <circle cx="310" cy="300" r="270" fill="url(#f-mat)"/>
+          <circle cx="310" cy="300" r="270" fill="url(#f-weave)"/>
+          <circle cx="310" cy="300" r="256" fill="none" stroke="#8c6d45" stroke-opacity=".22" stroke-width="1.4" stroke-dasharray="2 8" stroke-linecap="round"/>
+          <circle cx="310" cy="300" r="274" fill="none" stroke="#8c6d45" stroke-opacity=".12" stroke-width="1"/>
+
+          <!-- small plum sprig on the mat -->
+          <g class="f-sprig" opacity=".9">
+            <path d="M104 128 C124 146 142 160 166 172 M130 151 C140 144 148 134 152 122 M144 161 C158 162 170 158 180 150" fill="none" stroke="#4a362b" stroke-width="2.6" stroke-linecap="round"/>
+            <g fill="#c65b3f">
+              <circle cx="154" cy="120" r="5"/><circle cx="161" cy="126" r="5"/><circle cx="155" cy="132" r="5"/><circle cx="148" cy="127" r="5"/><circle cx="154" cy="127" r="2.6" fill="#edc380"/>
+              <circle cx="138" cy="142" r="4"/><circle cx="144" cy="136" r="4"/><circle cx="146" cy="144" r="4"/><circle cx="139" cy="136" r="4"/><circle cx="142" cy="140" r="2.2" fill="#edc380"/>
+              <circle cx="182" cy="148" r="4"/><circle cx="176" cy="143" r="4"/><circle cx="171" cy="150" r="4"/><circle cx="179" cy="152" r="4"/><circle cx="177" cy="148" r="2.2" fill="#edc380"/>
+            </g>
+          </g>
+
+          <!-- linen napkin + chopsticks -->
+          <g class="f-chopsticks">
+            <path d="M474 512 L584 458 L604 492 L492 552 Z" fill="#f6efe1" stroke="#d8c8ae" stroke-width="1.2"/>
+            <path d="M490 508 L582 464 M500 526 L594 481" fill="none" stroke="#b84a33" stroke-width="1.6" stroke-opacity=".55"/>
+            <path d="M444 514 L594 340" stroke="url(#f-chopstick)" stroke-width="8" stroke-linecap="round"/>
+            <path d="M448 534 L606 372" stroke="url(#f-chopstick)" stroke-width="8" stroke-linecap="round"/>
+            <path d="M448 518 L592 346" stroke="#b98558" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M452 538 L604 378" stroke="#b98558" stroke-opacity=".4" stroke-width="1.6" stroke-linecap="round"/>
+          </g>
+
+          <!-- soft shadow under the dish -->
+          <circle cx="312" cy="318" r="222" fill="url(#f-shadow)"/>
+
+          <!-- TANGYUAN -->
+          <g class="dish dish--tangyuan is-active" id="dishTangyuan">
+            <circle cx="310" cy="298" r="188" fill="url(#f-glaze)"/>
+            <circle cx="310" cy="298" r="188" fill="none" stroke="#cdbb9f" stroke-width="2"/>
+            <circle cx="310" cy="298" r="176" fill="none" stroke="#8b9da0" stroke-opacity=".55" stroke-width="1.8"/>
+            <circle cx="310" cy="298" r="166" fill="none" stroke="#8b9da0" stroke-opacity=".28" stroke-width="1.2"/>
+            <circle cx="310" cy="298" r="154" fill="url(#f-soup)"/>
+            <path d="M192 232 C222 180 284 154 342 160" fill="none" stroke="#fff4dd" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+            <path d="M200 348 C228 394 286 424 350 418" fill="none" stroke="#fff4dd" stroke-opacity=".25" stroke-width="3" stroke-linecap="round"/>
+            <path d="M236 252 C264 214 318 198 362 208 M238 368 C276 394 332 396 380 366 M374 246 C400 270 410 304 402 334" fill="none" stroke="#ffe9c4" stroke-opacity=".28" stroke-width="4" stroke-linecap="round"/>
+            <!-- osmanthus + goji -->
+            <g fill="#f6cd63">
+              <ellipse cx="205" cy="300" rx="3.4" ry="2.2" transform="rotate(25 205 300)"/>
+              <ellipse cx="286" cy="212" rx="3.2" ry="2" transform="rotate(-30 286 212)"/>
+              <ellipse cx="414" cy="274" rx="3.2" ry="2.1" transform="rotate(40 414 274)"/>
+              <ellipse cx="392" cy="378" rx="3.4" ry="2.1" transform="rotate(10 392 378)"/>
+              <ellipse cx="262" cy="408" rx="3.2" ry="2" transform="rotate(-20 262 408)"/>
+              <ellipse cx="432" cy="332" rx="2.8" ry="1.8" transform="rotate(55 432 332)"/>
+              <ellipse cx="232" cy="374" rx="2.8" ry="1.8" transform="rotate(-40 232 374)"/>
+              <ellipse cx="344" cy="436" rx="3" ry="1.9" transform="rotate(15 344 436)"/>
+              <ellipse cx="188" cy="252" rx="2.6" ry="1.7" transform="rotate(30 188 252)"/>
+            </g>
+            <g fill="#c23d2b">
+              <ellipse cx="212" cy="346" rx="9" ry="6" transform="rotate(-24 212 346)"/>
+              <ellipse cx="420" cy="314" rx="8.4" ry="5.6" transform="rotate(32 420 314)"/>
+              <ellipse cx="368" cy="232" rx="7.6" ry="5" transform="rotate(-12 368 232)"/>
+              <ellipse cx="209" cy="342" rx="3.2" ry="1.7" fill="#f08b6e" opacity=".7" transform="rotate(-24 209 342)"/>
+            </g>
+            <!-- tangyuan -->
+            <g class="f-balls">
+              <g>
+                <ellipse cx="247" cy="264" rx="42" ry="38" fill="#8e5b2e" opacity=".22"/>
+                <circle cx="245" cy="257" r="39" fill="url(#f-ball)"/>
+                <ellipse cx="232" cy="242" rx="11" ry="6" fill="#ffffff" opacity=".8" transform="rotate(-26 232 242)"/>
+              </g>
+              <g>
+                <ellipse cx="341" cy="237" rx="39" ry="35" fill="#8e5b2e" opacity=".22"/>
+                <circle cx="339" cy="231" r="36" fill="url(#f-ball)"/>
+                <ellipse cx="327" cy="217" rx="10" ry="5.4" fill="#ffffff" opacity=".8" transform="rotate(-26 327 217)"/>
+                <path d="M356 248 C364 240 366 230 362 220" fill="none" stroke="#d7c2a2" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+              </g>
+              <g>
+                <ellipse cx="389" cy="311" rx="41" ry="37" fill="#8e5b2e" opacity=".22"/>
+                <circle cx="387" cy="305" r="38" fill="url(#f-ball)"/>
+                <ellipse cx="374" cy="290" rx="10" ry="5.6" fill="#ffffff" opacity=".8" transform="rotate(-26 374 290)"/>
+              </g>
+              <g>
+                <ellipse cx="325" cy="358" rx="44" ry="39" fill="#8e5b2e" opacity=".24"/>
+                <circle cx="323" cy="351" r="41" fill="url(#f-ball)"/>
+                <ellipse cx="309" cy="334" rx="11" ry="6" fill="#ffffff" opacity=".82" transform="rotate(-26 309 334)"/>
+                <path d="M336 384 C352 378 362 366 365 352" fill="none" stroke="#cfb897" stroke-width="2.6" stroke-linecap="round" opacity=".6"/>
+              </g>
+              <g>
+                <ellipse cx="238" cy="345" rx="40" ry="36" fill="#8e5b2e" opacity=".22"/>
+                <circle cx="236" cy="339" r="37" fill="url(#f-ball)"/>
+                <ellipse cx="224" cy="324" rx="9.6" ry="5.2" fill="#ffffff" opacity=".8" transform="rotate(-26 224 324)"/>
+              </g>
+              <g class="f-ball-center">
+                <ellipse cx="300" cy="301" rx="40" ry="37" fill="#8e5b2e" opacity=".28"/>
+                <circle cx="298" cy="294" r="38" fill="url(#f-ball)"/>
+                <ellipse cx="285" cy="279" rx="10" ry="5.4" fill="#ffffff" opacity=".85" transform="rotate(-26 285 279)"/>
+                <path d="M292 296 C298 290 304 290 310 296 C314 302 310 310 303 310" fill="none" stroke="#d5bf9e" stroke-width="2.2" stroke-linecap="round" opacity=".7"/>
+              </g>
+            </g>
+          </g>
+
+          <!-- JIAOZI -->
+          <g class="dish dish--jiaozi" id="dishJiaozi">
+            <circle cx="310" cy="298" r="188" fill="url(#f-glaze)"/>
+            <circle cx="310" cy="298" r="188" fill="none" stroke="#cdbb9f" stroke-width="2"/>
+            <circle cx="310" cy="298" r="176" fill="none" stroke="#8b9da0" stroke-opacity=".55" stroke-width="1.8"/>
+            <circle cx="310" cy="298" r="168" fill="none" stroke="#8b9da0" stroke-opacity=".24" stroke-width="1.2"/>
+            <circle cx="310" cy="298" r="164" fill="#f8f1e4" opacity=".55"/>
+            <path d="M182 216 C214 172 268 150 322 154" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+
+            <!-- dumplings around the plate -->
+            <g class="f-dumplings">
+              <use href="#f-dumpling" transform="translate(310 196) rotate(0)"/>
+              <use href="#f-dumpling" transform="translate(395 233) rotate(51.4)"/>
+              <use href="#f-dumpling" transform="translate(430 318) rotate(102.9)"/>
+              <use href="#f-dumpling" transform="translate(395 403) rotate(154.3)"/>
+              <use href="#f-dumpling" transform="translate(310 440) rotate(205.7)"/>
+              <use href="#f-dumpling" transform="translate(225 403) rotate(257.1)"/>
+              <use href="#f-dumpling" transform="translate(190 318) rotate(308.6)"/>
+            </g>
+
+            <!-- vinegar dish -->
+            <circle cx="310" cy="318" r="56" fill="#8a643c" opacity=".2"/>
+            <circle cx="310" cy="314" r="54" fill="url(#f-glaze)" stroke="#cbb89b" stroke-width="1.6"/>
+            <circle cx="310" cy="314" r="43" fill="url(#f-vinegar)"/>
+            <path d="M280 292 C288 281 302 275 318 276" fill="none" stroke="#d9a27a" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+            <g fill="#86a36f">
+              <circle cx="296" cy="306" r="2.6"/><circle cx="326" cy="320" r="2.3"/><circle cx="310" cy="334" r="2.4"/><circle cx="332" cy="298" r="2"/>
+              <circle cx="302" cy="318" r="1.4" fill="#f5e9cf"/><circle cx="322" cy="306" r="1.2" fill="#f5e9cf"/><circle cx="316" cy="328" r="1.2" fill="#f5e9cf"/>
+            </g>
+
+            <!-- scattered scallion on the plate -->
+            <g fill="#7c9a62">
+              <circle cx="278" cy="158" r="2.2"/><circle cx="356" cy="168" r="1.8"/><circle cx="462" cy="350" r="2"/><circle cx="160" cy="350" r="2.1"/>
+              <circle cx="344" cy="474" r="2.2"/><circle cx="272" cy="468" r="1.8"/><circle cx="156" cy="272" r="1.8"/>
+            </g>
+          </g>
+
+          <!-- rising steam -->
+          <g class="bowl__steam" fill="none" stroke="#fffaf0" stroke-linecap="round">
+            <path class="steam steam--a" d="M278 96 C262 72 288 56 276 28 C268 12 280 2 280 -8" stroke-width="5"/>
+            <path class="steam steam--b" d="M318 88 C336 62 306 44 322 16 C330 2 320 -8 322 -14" stroke-width="4.2"/>
+            <path class="steam steam--c" d="M352 100 C338 78 360 62 350 38" stroke-width="3.8"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="tear tear--bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 108" preserveAspectRatio="none">
+        <path d="M0 76 C120 42 230 34 350 54 C470 74 560 104 690 98 C820 92 910 38 1040 34 C1160 30 1280 62 1440 44 V108 H0 Z" fill="#0a1420"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============ 03 · 灯 ============ -->
+  <section class="lamp" id="lamp" aria-labelledby="lampTitle">
+    <div class="lamp__bg" aria-hidden="true"></div>
+    <div class="stars stars--lamp" id="starsLamp" aria-hidden="true"></div>
+    <canvas class="snow snow--lamp" id="snowLamp" aria-hidden="true"></canvas>
+
+    <div class="container lamp__inner">
+      <p class="section-mark section-mark--light reveal"><span>03</span><i></i><span>留一盏灯</span></p>
+      <h2 class="lamp__title reveal" id="lampTitle">给惦记的人，<br>留一盏灯。</h2>
+      <p class="lamp__lead reveal">不用多贵重的礼物，一句“记得吃饭”就够暖了。<br>写下 TA 的称呼，这盏灯会替你亮着。</p>
+
+      <form class="lamp-form reveal" id="lampForm" novalidate>
+        <label class="sr-only" for="lampName">TA 的称呼</label>
+        <div class="lamp-form__field">
+          <span class="lamp-form__prefix" aria-hidden="true">留给</span>
+          <input id="lampName" name="name" type="text" inputmode="text" autocomplete="off" maxlength="12" placeholder="妈妈、阿婆、老友……" aria-describedby="lampError">
+          <button class="btn btn--ember btn--lamp" id="lampSubmit" type="submit">
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.8c.5 2.7 3.5 4.2 3.5 7.7a3.5 3.5 0 0 1-7 0c0-3.5 3-5 3.5-7.7Z" fill="currentColor"/>
+              <path d="M12 14.4v5.2M8.6 19.8h6.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <span>为 TA 点灯</span>
+          </button>
+        </div>
+        <p class="lamp-form__error" id="lampError" role="alert" hidden></p>
+        <div class="lamp-form__quick">
+          <span>或者，先替 TA 点上：</span>
+          <button type="button" data-fill="妈妈">妈妈</button>
+          <button type="button" data-fill="外婆">外婆</button>
+          <button type="button" data-fill="自己">自己</button>
+        </div>
+      </form>
+
+      <div class="lamp-result" id="lampResult" hidden>
+        <div class="lamp-result__card">
+          <div class="lamp-result__top">
+            <div>
+              <p class="lamp-result__eyebrow" id="lampResultEyebrow">灯亮着了</p>
+              <h3 class="lamp-result__title">这盏灯，留给 <span id="lampResultName">妈妈</span></h3>
+            </div>
+            <span class="seal seal--small" aria-hidden="true"><span>冬</span><span>至</span></span>
+          </div>
+          <p class="lamp-result__message" id="lampMessage"></p>
+          <div class="lamp-result__actions">
+            <button class="btn btn--ink" id="copyBlessing" type="button">
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="8.5" y="8.5" width="10.5" height="11.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M15.5 8.5V6.2a1.7 1.7 0 0 0-1.7-1.7H6.2a1.7 1.7 0 0 0-1.7 1.7v8.2a1.7 1.7 0 0 0 1.7 1.7h2.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+              <span>复制祝福语</span>
+            </button>
+            <button class="btn btn--ghost" id="shareBlessing" type="button" hidden>
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 15.5V4M7.8 8.2 12 4l4.2 4.2M5 13.5v4.7A1.8 1.8 0 0 0 6.8 20h10.4a1.8 1.8 0 0 0 1.8-1.8v-4.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>直接分享</span>
+            </button>
+            <button class="link-btn" id="relightBtn" type="button">换一个人，再点一盏</button>
+          </div>
+          <p class="lamp-result__status" id="lampStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="lamp__town">
+      <div class="lamp__tag" id="lampTag" hidden aria-live="polite">
+        <span class="lamp__tag-inner">给 <b id="lampTagName"></b> 留的灯</span>
+        <i aria-hidden="true"></i>
+      </div>
+      <svg class="town" viewBox="0 0 1440 540" preserveAspectRatio="xMidYMax slice" role="img" aria-label="雪夜里的小村庄，一扇亮着暖灯的窗">
+        <defs>
+          <linearGradient id="t-window" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff0c4"/>
+            <stop offset=".55" stop-color="#f7b35f"/>
+            <stop offset="1" stop-color="#dd7838"/>
+          </linearGradient>
+          <linearGradient id="t-window-dim" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#4d6277"/>
+            <stop offset="1" stop-color="#283a4c"/>
+          </linearGradient>
+          <linearGradient id="t-snow" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f2f7fb"/>
+            <stop offset=".55" stop-color="#ccdbe8"/>
+            <stop offset="1" stop-color="#9bb3c8"/>
+          </linearGradient>
+          <linearGradient id="t-roof" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f4f8fc"/>
+            <stop offset=".7" stop-color="#c8d8e5"/>
+            <stop offset="1" stop-color="#a9bfd2"/>
+          </linearGradient>
+          <linearGradient id="t-house" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#203245"/>
+            <stop offset="1" stop-color="#142232"/>
+          </linearGradient>
+          <linearGradient id="t-house-far" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#182a3c"/>
+            <stop offset="1" stop-color="#101e2d"/>
+          </linearGradient>
+          <linearGradient id="t-ground" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#cddce9"/>
+            <stop offset=".45" stop-color="#9ab4ca"/>
+            <stop offset="1" stop-color="#5e7a95"/>
+          </linearGradient>
+          <radialGradient id="t-halo" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#ffc778" stop-opacity=".42"/>
+            <stop offset=".5" stop-color="#f5a45b" stop-opacity=".18"/>
+            <stop offset="1" stop-color="#f5a45b" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="t-spill" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#ffc572" stop-opacity=".55"/>
+            <stop offset=".6" stop-color="#ffb866" stop-opacity=".2"/>
+            <stop offset="1" stop-color="#ffb866" stop-opacity="0"/>
+          </radialGradient>
+          <clipPath id="t-center-sky">
+            <rect x="0" y="0" width="1440" height="560"/>
+          </clipPath>
+        </defs>
+
+        <!-- far hills -->
+        <path d="M0 318 C130 276 230 300 346 270 C470 238 570 272 702 248 C838 222 942 258 1078 242 C1208 226 1322 256 1440 226 L1440 540 H0 Z" fill="#122538"/>
+        <path d="M0 382 C152 350 252 372 398 340 C540 310 634 348 756 338 C878 328 996 346 1126 322 C1246 300 1348 330 1440 312 L1440 540 H0 Z" fill="#0e1d2d"/>
+
+        <!-- distant pines -->
+        <g fill="#0c1a29">
+          <path d="M64 364 L82 320 L100 364 Z M74 344 L82 312 L90 344 Z M112 374 L128 336 L144 374 Z"/>
+          <path d="M1322 346 L1344 296 L1366 346 Z M1334 322 L1344 284 L1354 322 Z M1378 358 L1396 316 L1414 358 Z"/>
+          <path d="M500 334 L516 300 L532 334 Z M540 340 L552 312 L564 340 Z"/>
+        </g>
+
+        <!-- warm halo behind the central house -->
+        <ellipse class="town__halo" cx="720" cy="372" rx="360" ry="245" fill="url(#t-halo)"/>
+
+        <!-- ===== far-left house ===== -->
+        <g>
+          <rect x="128" y="352" width="144" height="112" fill="url(#t-house-far)"/>
+          <path d="M104 358 L200 292 L296 358 Z" fill="url(#t-roof)"/>
+          <path d="M104 358 L200 292 L296 358 L288 364 L200 306 L112 364 Z" fill="#16283a" opacity=".8"/>
+          <rect x="148" y="376" width="28" height="34" rx="2" fill="#1f3245" stroke="#0e1a26" stroke-width="3"/>
+          <g class="window window--extra" style="--d:.75s">
+            <rect x="148" y="376" width="28" height="34" rx="2" fill="url(#t-window-dim)"/>
+            <rect class="window__lit" x="148" y="376" width="28" height="34" rx="2" fill="url(#t-window)"/>
+            <path class="window__lit" d="M162 376 V410 M148 393 H176" stroke="#5d3219" stroke-width="2.4"/>
+          </g>
+          <g class="window window--base">
+            <rect x="220" y="376" width="28" height="34" rx="2" fill="url(#t-window)"/>
+            <path d="M234 376 V410 M220 393 H248" stroke="#5d3219" stroke-width="2.4"/>
+          </g>
+          <rect x="186" y="420" width="28" height="44" rx="2" fill="#26394c" stroke="#0f1b28" stroke-width="2"/>
+        </g>
+
+        <!-- ===== left house ===== -->
+        <g>
+          <rect x="318" y="334" width="176" height="130" fill="url(#t-house)"/>
+          <rect x="330" y="444" width="152" height="4" fill="#0e1a26" opacity=".5"/>
+          <path d="M292 342 L406 250 L520 342 Z" fill="url(#t-roof)"/>
+          <path d="M292 342 L406 250 L520 342 L510 350 L406 266 L302 350 Z" fill="#16283a" opacity=".82"/>
+          <path d="M338 316 C356 306 372 318 392 306 C408 298 424 306 436 316 C420 312 410 318 396 322 C376 328 358 324 338 316 Z" fill="#f6fafc" opacity=".85"/>
+          <g class="window window--extra" style="--d:.2s">
+            <rect x="344" y="368" width="36" height="42" rx="2" fill="url(#t-window-dim)"/>
+            <rect class="window__lit" x="344" y="368" width="36" height="42" rx="2" fill="url(#t-window)"/>
+            <path class="window__lit" d="M362 368 V410 M344 389 H380" stroke="#5d3219" stroke-width="2.8"/>
+          </g>
+          <g class="window window--extra" style="--d:.45s">
+            <rect x="432" y="368" width="36" height="42" rx="2" fill="url(#t-window-dim)"/>
+            <rect class="window__lit" x="432" y="368" width="36" height="42" rx="2" fill="url(#t-window)"/>
+            <path class="window__lit" d="M450 368 V410 M432 389 H468" stroke="#5d3219" stroke-width="2.8"/>
+          </g>
+        </g>
+
+        <!-- ===== right house ===== -->
+        <g>
+          <rect x="946" y="336" width="176" height="128" fill="url(#t-house)"/>
+          <rect x="958" y="444" width="152" height="4" fill="#0e1a26" opacity=".5"/>
+          <path d="M920 344 L1034 252 L1148 344 Z" fill="url(#t-roof)"/>
+          <path d="M920 344 L1034 252 L1148 344 L1138 352 L1034 268 L930 352 Z" fill="#16283a" opacity=".82"/>
+          <path d="M984 322 C1002 310 1020 322 1038 310 C1054 302 1070 310 1084 320 C1064 316 1052 322 1038 326 C1018 330 1000 328 984 322 Z" fill="#f6fafc" opacity=".85"/>
+          <g class="window window--extra" style="--d:.3s">
+            <rect x="974" y="370" width="36" height="42" rx="2" fill="url(#t-window-dim)"/>
+            <rect class="window__lit" x="974" y="370" width="36" height="42" rx="2" fill="url(#t-window)"/>
+            <path class="window__lit" d="M992 370 V412 M974 391 H1010" stroke="#5d3219" stroke-width="2.8"/>
+          </g>
+          <g class="window window--extra" style="--d:.55s">
+            <rect x="1060" y="370" width="36" height="42" rx="2" fill="url(#t-window-dim)"/>
+            <rect class="window__lit" x="1060" y="370" width="36" height="42" rx="2" fill="url(#t-window)"/>
+            <path class="window__lit" d="M1078 370 V412 M1060 391 H1096" stroke="#5d3219" stroke-width="2.8"/>
+          </g>
+        </g>
+
+        <!-- ===== far-right house ===== -->
+        <g>
+          <rect x="1164" y="352" width="144" height="112" fill="url(#t-house-far)"/>
+          <path d="M1140 358 L1236 292 L1332 358 Z" fill="url(#t-roof)"/>
+          <path d="M1140 358 L1236 292 L1332 358 L1324 364 L1236 306 L1148 364 Z" fill="#16283a" opacity=".8"/>
+          <g class="window window--base">
+            <rect x="1184" y="376" width="28" height="34" rx="2" fill="url(#t-window)"/>
+            <path d="M1198 376 V410 M1184 393 H1212" stroke="#5d3219" stroke-width="2.4"/>
+          </g>
+          <g class="window window--extra" style="--d:.85s">
+            <rect x="1256" y="376" width="28" height="34" rx="2" fill="url(#t-window-dim)"/>
+            <rect class="window__lit" x="1256" y="376" width="28" height="34" rx="2" fill="url(#t-window)"/>
+            <path class="window__lit" d="M1270 376 V410 M1256 393 H1284" stroke="#5d3219" stroke-width="2.4"/>
+          </g>
+          <rect x="1230" y="420" width="28" height="44" rx="2" fill="#26394c" stroke="#0f1b28" stroke-width="2"/>
+        </g>
+
+        <!-- ===== central house ===== -->
+        <g>
+          <!-- chimney + smoke -->
+          <rect x="786" y="228" width="32" height="66" fill="#1a2a3b"/>
+          <path d="M778 230 C786 214 818 214 826 230 Z" fill="url(#t-snow)"/>
+          <g class="town__smoke" fill="none" stroke="#dbe8f2" stroke-linecap="round">
+            <path class="smoke smoke--1" d="M802 206 C790 186 814 170 800 148 C790 132 806 118 800 102" stroke-width="7"/>
+            <path class="smoke smoke--2" d="M806 204 C822 184 800 166 816 144 C826 130 814 114 820 100" stroke-width="5"/>
+            <path class="smoke smoke--3" d="M802 202 C798 184 810 174 802 158" stroke-width="4"/>
+          </g>
+
+          <!-- body -->
+          <rect x="590" y="340" width="260" height="144" fill="url(#t-house)"/>
+          <rect x="590" y="466" width="260" height="8" fill="#0c1724" opacity=".55"/>
+          <rect x="606" y="356" width="228" height="4" fill="#2d4359" opacity=".65"/>
+
+          <!-- snow roof -->
+          <path d="M548 350 L720 184 L892 350 Z" fill="url(#t-roof)"/>
+          <path d="M720 184 L892 350 L876 350 L720 204 L564 350 L548 350 Z" fill="#f7fafc" opacity=".55"/>
+          <path d="M548 350 L720 184 L892 350 L884 360 L720 200 L556 360 Z" fill="#142435"/>
+          <path d="M556 360 C586 348 606 352 626 364 C648 348 670 348 692 362 C712 348 734 348 754 362 C776 348 798 348 820 362 C838 350 862 350 884 360 L892 350 L548 350 Z" fill="#e6eef6"/>
+          <!-- attic window -->
+          <circle cx="720" cy="294" r="18" fill="url(#t-window-dim)" stroke="#2a1b12" stroke-width="5"/>
+          <circle class="window__base" cx="720" cy="294" r="15" fill="url(#t-window)"/>
+          <path d="M720 280 V308 M706 294 H734" stroke="#5d3219" stroke-width="2.6"/>
+
+          <!-- warm windows -->
+          <g class="town__windows">
+            <ellipse class="town__spill" cx="655" cy="424" rx="88" ry="64" fill="url(#t-spill)"/>
+            <ellipse class="town__spill" cx="785" cy="424" rx="88" ry="64" fill="url(#t-spill)"/>
+            <rect x="620" y="372" width="70" height="72" rx="3" fill="url(#t-window)" stroke="#2b1a11" stroke-width="6"/>
+            <path d="M655 372 V444 M620 408 H690" stroke="#2b1a11" stroke-width="5"/>
+            <path d="M624 376 H650 M660 376 H686" stroke="#fff4cf" stroke-opacity=".8" stroke-width="2.4" stroke-linecap="round"/>
+            <rect x="750" y="372" width="70" height="72" rx="3" fill="url(#t-window)" stroke="#2b1a11" stroke-width="6"/>
+            <path d="M785 372 V444 M750 408 H820" stroke="#2b1a11" stroke-width="5"/>
+            <path d="M754 376 H780 M790 376 H816" stroke="#fff4cf" stroke-opacity=".8" stroke-width="2.4" stroke-linecap="round"/>
+          </g>
+
+          <!-- curtain silhouettes inside windows -->
+          <path d="M626 376 H646 C642 390 636 398 626 404 Z M684 376 H664 C668 392 676 402 690 406 Z" fill="#b55a2c" opacity=".5"/>
+          <path d="M756 376 H776 C772 390 766 398 756 404 Z M814 376 H794 C798 392 806 402 820 406 Z" fill="#b55a2c" opacity=".5"/>
+
+          <!-- door -->
+          <rect x="694" y="386" width="52" height="98" rx="3" fill="#3b2417" stroke="#23140d" stroke-width="5"/>
+          <rect x="704" y="398" width="32" height="34" rx="2" fill="url(#t-window)"/>
+          <path d="M720 398 V432 M704 415 H736" stroke="#3b2417" stroke-width="3.2"/>
+          <circle cx="735" cy="448" r="3" fill="#e2b06e"/>
+          <rect x="686" y="478" width="68" height="9" rx="3" fill="#c6d6e3"/>
+
+          <!-- footprints in the snow -->
+          <g fill="#5d7b96" opacity=".62">
+            <ellipse cx="770" cy="520" rx="7.5" ry="3.8" transform="rotate(-18 770 520)"/>
+            <ellipse cx="752" cy="511" rx="7" ry="3.5" transform="rotate(-18 752 511)"/>
+            <ellipse cx="764" cy="503" rx="6.6" ry="3.3" transform="rotate(-18 764 503)"/>
+            <ellipse cx="746" cy="496" rx="6.2" ry="3.1" transform="rotate(-18 746 496)"/>
+            <ellipse cx="756" cy="489" rx="5.8" ry="2.9" transform="rotate(-18 756 489)"/>
+            <ellipse cx="740" cy="483" rx="5.4" ry="2.7" transform="rotate(-18 740 483)"/>
+            <ellipse cx="748" cy="476" rx="5" ry="2.5" transform="rotate(-18 748 476)"/>
+          </g>
+        </g>
+
+        <!-- foreground snow ground -->
+        <path d="M0 486 C132 464 246 480 374 472 C516 462 608 480 720 476 C834 472 936 460 1064 472 C1202 484 1322 466 1440 476 L1440 540 L0 540 Z" fill="url(#t-ground)"/>
+        <path d="M0 490 C132 470 246 484 374 477 C516 468 608 484 720 481" fill="none" stroke="#f2f8fc" stroke-opacity=".55" stroke-width="2.4"/>
+        <path d="M720 481 C834 477 936 465 1064 477 C1202 488 1322 472 1440 481" fill="none" stroke="#f2f8fc" stroke-opacity=".45" stroke-width="2.4"/>
+        <ellipse class="town__ground-glow" cx="720" cy="500" rx="300" ry="48" fill="url(#t-spill)" opacity=".6"/>
+
+        <!-- foreground bare trees -->
+        <g fill="none" stroke="#0a1521" stroke-linecap="round">
+          <path d="M68 540 C76 506 72 468 84 428 C92 402 100 380 98 352" stroke-width="7"/>
+          <path d="M82 440 C100 428 114 410 120 386 M80 466 C60 452 48 436 42 416 M88 408 C84 390 86 372 94 356" stroke-width="3.2"/>
+          <path d="M1392 542 C1382 506 1388 468 1374 428 C1366 404 1358 380 1362 354" stroke-width="7"/>
+          <path d="M1376 440 C1358 428 1344 410 1338 388 M1378 466 C1398 452 1412 438 1420 418 M1368 408 C1372 392 1370 374 1360 358" stroke-width="3.2"/>
+        </g>
+        <!-- snow on branches -->
+        <g fill="none" stroke="#dbe7f1" stroke-linecap="round" opacity=".65">
+          <path d="M86 430 C102 420 114 404 119 390" stroke-width="2"/>
+          <path d="M1374 432 C1360 422 1348 406 1342 392" stroke-width="2"/>
+          <path d="M62 540 H98" stroke-width="4"/>
+        </g>
+      </svg>
+    </div>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__quote reveal">今夜最长，此后渐长。</p>
+        <div class="footer__meta">
+          <span>冬至 · <span data-year>2026</span></span>
+          <span>背景音乐《夜归》为本站原创合成</span>
+          <span>愿你有人惦记，有灯可归</span>
+        </div>
+        <a class="footer__top" href="#top">回到顶上 <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ============ 音乐播放器 ============ -->
+  <aside class="player" id="player" data-state="idle" aria-label="背景音乐《夜归》播放器">
+    <button class="player__toggle" id="playerToggle" type="button" aria-label="播放背景音乐《夜归》" aria-pressed="false">
+      <span class="player__ring" aria-hidden="true"></span>
+      <svg class="player__icon player__icon--play" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 6.4c0-.8.9-1.3 1.6-.9l7.2 4.7c.6.4.6 1.3 0 1.7l-7.2 4.7c-.7.4-1.6-.1-1.6-.9V6.4Z" fill="currentColor"/>
+      </svg>
+      <svg class="player__icon player__icon--pause" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="7" y="6" width="3.6" height="12" rx="1.3" fill="currentColor"/>
+        <rect x="13.4" y="6" width="3.6" height="12" rx="1.3" fill="currentColor"/>
+      </svg>
+    </button>
+    <div class="player__meta">
+      <span class="player__title">夜归 <i>原创氛围曲</i></span>
+      <span class="player__sub" id="playerSub">点开听 · 不吵，刚好配今晚</span>
+    </div>
+    <div class="player__eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </aside>
+  <audio id="bgm" src="./audio/yegui.mp3" loop preload="metadata"></audio>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
