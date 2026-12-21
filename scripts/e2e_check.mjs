@@ -218,6 +218,9 @@ async function scrollToSel(page, sel, offset = 0) {
       resultHidden: document.querySelector('#lampResult').hidden,
       name: document.querySelector('#lampResultName').textContent,
       message: document.querySelector('#lampMessage').textContent,
+      cardText: document.querySelector('#lampResult').textContent,
+      cardHtml: document.querySelector('#lampResult').innerHTML,
+      hint: document.querySelector('.lamp-result__hint').textContent,
       lampLit: document.querySelector('#lamp').classList.contains('is-lit'),
       tagHidden: document.querySelector('#lampTag').hidden,
       tagName: document.querySelector('#lampTagName').textContent,
@@ -238,7 +241,8 @@ async function scrollToSel(page, sel, offset = 0) {
   check('URL updated with ?to=妈妈', lit.to === '妈妈' && lit.search.startsWith('?to='), lit.search);
   check('hero + letter personalized', lit.kicker === '给 妈妈 · 冬至夜' && lit.letterTo === '妈妈：' && lit.title.includes('妈妈'), `${lit.kicker} / ${lit.letterTo} / ${lit.title}`);
   check('village lit with name tag', lit.tagHidden === false && lit.tagName === '妈妈');
-  check('message includes name + link', lit.message.includes('妈妈，冬至快乐。') && lit.message.includes('给你留了一盏灯：') && lit.message.includes('?to='), lit.message.replace(/\n/g, ' | ').slice(0, 130));
+  check('message includes name + warm line', lit.message.includes('妈妈，冬至快乐。') && lit.message.includes('给你留了一盏灯，等你来坐坐。'), lit.message.replace(/\n/g, ' | ').slice(0, 130));
+  check('result card never exposes the URL', !/https?:\/\/|github\.io|\?to=/.test(lit.cardText) && !/https?:\/\/|github\.io|\?to=/.test(lit.cardHtml) && lit.hint.includes('专属链接'), `${lit.cardText.replace(/\n/g, ' | ').slice(0, 140)} / hint=${lit.hint}`);
   check('input trimmed & kept', lit.inputValue === '妈妈');
   await page.screenshot({ path: path.join(outDir, 'desktop-lamp-lit.png') });
   await page.evaluate(() => window.scrollBy(0, window.innerHeight * 0.55));
@@ -357,6 +361,7 @@ async function scrollToSel(page, sel, offset = 0) {
     paused: document.querySelector('#bgm').paused,
     time: document.querySelector('#bgm').currentTime,
     message: document.querySelector('#lampMessage').textContent,
+    cardText: document.querySelector('#lampResult').textContent,
     scrollY: window.scrollY,
   }));
   check('?to= load: title', pre.title.includes('妈妈') && pre.title.includes('今夜最长'), pre.title);
@@ -366,7 +371,7 @@ async function scrollToSel(page, sel, offset = 0) {
   check('?to= load: input prefilled', pre.inputValue === '妈妈');
   check('?to= load: no autoplay for recipients', pre.state === 'idle' && pre.paused === true && pre.time === 0, `${pre.state} paused=${pre.paused} t=${pre.time}`);
   check('?to= load: stays at top', pre.scrollY === 0, String(pre.scrollY));
-  check('?to= load: message uses recipient + link', pre.message.includes('妈妈，冬至快乐。') && pre.message.includes('?to='));
+  check('?to= load: card shows recipient but hides URL', pre.message.includes('妈妈，冬至快乐。') && pre.message.includes('等你来坐坐') && !/https?:\/\/|github\.io|\?to=/.test(pre.message) && !/https?:\/\/|github\.io|\?to=/.test(pre.cardText), pre.message.replace(/\n/g, ' | ').slice(0, 130));
   await page.waitForTimeout(200);
   await page.screenshot({ path: path.join(outDir, 'desktop-to-mama-hero.png') });
 
@@ -485,6 +490,8 @@ async function scrollToSel(page, sel, offset = 0) {
     return { hidden: b.hidden, display: getComputedStyle(b).display, real: typeof navigator.share };
   });
   check('share button hidden when Web Share is unavailable', hidden.hidden === true && hidden.display === 'none' && hidden.real === 'undefined', JSON.stringify(hidden));
+  const hintNoShare = await pageHidden.evaluate(() => document.querySelector('#lampHint').textContent);
+  check('hint drops the share button when Web Share is unavailable', hintNoShare.includes('点「复制祝福语」') && !hintNoShare.includes('直接分享'), hintNoShare);
   check('no errors (share unavailable)', logsHidden.length === 0, logsHidden.join(' ; '));
   await ctxHidden.close();
 

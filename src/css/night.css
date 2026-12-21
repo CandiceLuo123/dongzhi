@@ -300,9 +300,18 @@
   transition: color .25s, text-decoration-color .25s;
 }
 .link-btn:hover { color: var(--cinnabar-deep); text-decoration-color: rgba(146, 53, 34, .6); }
+.lamp-result__hint {
+  position: relative;
+  margin: 14px 0 0;
+  font-family: var(--font-kai);
+  font-size: .86rem;
+  line-height: 1.65;
+  letter-spacing: .03em;
+  color: #705b48;
+}
 .lamp-result__status {
   position: relative;
-  margin-top: 12px;
+  margin-top: 6px;
   min-height: 1.3em;
   font-family: var(--font-kai);
   font-size: .86rem;

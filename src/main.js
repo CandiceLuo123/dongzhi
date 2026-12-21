@@ -52,6 +52,7 @@ const lampResult = $('#lampResult');
 const lampResultName = $('#lampResultName');
 const lampMessage = $('#lampMessage');
 const lampStatus = $('#lampStatus');
+const lampHint = $('#lampHint');
 const lampTag = $('#lampTag');
 const lampTagName = $('#lampTagName');
 const copyBtn = $('#copyBlessing');
@@ -385,14 +386,10 @@ function buildShareMessage(name) {
   return `${shareIntro(name)}\n给你留了一盏灯：${buildShareUrl(name)}`;
 }
 
-/* Shown on the card: same words and destination, with the name left readable
-   instead of percent-encoded. Copy / share still use the encoded URL. */
+/* Shown on the card: the blessing only, never the URL. The personal link is
+   still included when the visitor copies or shares the message. */
 function buildDisplayMessage(name) {
-  const url = new URL(window.location.href);
-  url.hash = '';
-  url.search = '';
-  const link = `${url.origin}${url.pathname}${name ? `?to=${name}` : ''}`;
-  return `${shareIntro(name)}\n给你留了一盏灯：${link}`;
+  return `${shareIntro(name)}\n给你留了一盏灯，等你来坐坐。`;
 }
 
 function setLampStatus(message) {
@@ -577,6 +574,8 @@ if (typeof navigator.share === 'function') {
       }
     }
   });
+} else {
+  lampHint.textContent = '点「复制祝福语」，专属链接会跟着祝福一起捎过去。';
 }
 
 relightBtn.addEventListener('click', () => {
